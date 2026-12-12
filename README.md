@@ -16,6 +16,7 @@ Un graphe de connaissances **Neo4j** fournit les contraintes : zones, météo, r
 | [Éducation et salaire aux États-Unis](https://github.com/FarahJallouz/education-salaire-etats-unis-ipums-cps) | Régression OLS (IPUMS CPS 2023) | Python, statsmodels |
 | [Changement climatique en Tunisie : tableau de bord](https://github.com/FarahJallouz/climat-tunisia-dashboard) | Pipeline ERA5 / NOAA, migration R → Python | Python, Dash |
 | [Analyse climatique en Tunisie (1975–2025)](https://github.com/FarahJallouz/analyse-climat-tunisie-temperature-co2) | Tendances, corrélation température–CO₂ | R, ggplot2 |
+| [Analyse de survie des cryptomonnaies](https://github.com/FarahJallouz/analyse-survie-cryptomonnaies) | Kaplan-Meier, Weibull sous censure, bootstrap (1 158 tokens) | Python, lifelines |
 | [Fiabilité des panneaux photovoltaïques](https://github.com/FarahJallouz/fiabilite-panneaux-photovoltaiques-weibull) | Loi de Weibull, maximum de vraisemblance, censure | Python, SciPy |
 | [Usage de l'IA chez les étudiants ingénieurs](https://github.com/FarahJallouz/analyse-usage-ia-etudiants-clustering) | ACP, clustering | R |
 
